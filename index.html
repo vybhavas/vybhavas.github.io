@@ -71,8 +71,8 @@
   @media(max-width:760px){.nav nav{display:none}}
 
   /* hero */
-  .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(2rem,5vw,5rem);align-items:center;
-    min-height:calc(90vh - 64px);padding-block:clamp(4rem,9vh,7rem)}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(2rem,5vw,5rem);align-items:start;
+    min-height:calc(74vh - 64px);padding-block:clamp(2rem,5vh,3.4rem)}
   @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;min-height:auto;align-items:start}}
   .hero h1{font-size:clamp(3rem,9vw,7rem);letter-spacing:-.03em;line-height:.95;margin-top:1.4rem}
   .hero .lead{font-family:var(--serif);font-weight:300;font-size:clamp(1.12rem,1.8vw,1.45rem);line-height:1.55;
@@ -158,7 +158,7 @@
     writing-mode:vertical-rl;transform:rotate(180deg);font-size:.64rem;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);opacity:.75}
   @media(max-width:1330px){section[data-index]::after{display:none}}
   /* hero: camera grid, viewfinder, reel note */
-  .hero{position:relative;isolation:isolate}
+  .hero{position:relative;isolation:isolate;padding-block:0}
   .viewfinder{position:relative;padding:14px}
   .vf{position:absolute;width:22px;height:22px;opacity:.6;pointer-events:none}
   .vf.tl{top:0;left:0;border-top:1px solid var(--fg);border-left:1px solid var(--fg)}
@@ -184,6 +184,7 @@
   /* light paper sections (About, Book) for rhythm */
   section.paper{--fg:#1f1c18;--muted:#6e675d;--faint:rgba(31,28,24,.08);--line:rgba(31,28,24,.2);--accent:#9b4b2d;
     color:var(--fg);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#eee8dc,#e5ddce)}
+
   section.paper ::selection{background:#1f1c18;color:#eee8dc}
   section.paper .btn:hover{color:var(--accent);border-color:var(--accent)}
   .about-grid .portrait-frame{padding:10px;background:#f8f4ec;transform:rotate(-1.4deg);
