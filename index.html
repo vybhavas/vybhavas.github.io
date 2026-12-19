@@ -781,7 +781,7 @@
   setPalette('dusk');
 
   /* frames: on touch devices (no hover) autoplay the clip in view */
-  if (matchMedia('(hover: none)').matches && 'IntersectionObserver' in window) {
+  if ((matchMedia('(hover: none)').matches || innerWidth <= 760) && 'IntersectionObserver' in window) {
     const fio = new IntersectionObserver(es => es.forEach(e => {
       const v = e.target.querySelector('video');
       if (e.isIntersecting) { e.target.classList.add('on'); v.play().catch(() => {}); }
